@@ -1,0 +1,12 @@
+metric,value
+total_wall_time_ms,79.2752
+total_kernel_time_ms,1.1624
+avg_kernel_per_step_us,5.8122
+min_kernel_per_step_us,5.2800
+max_kernel_per_step_us,8.7680
+num_steps,200
+grid_nx,101
+grid_ny,101
+dt,0.005000
+dx,0.010000
+lambda2,0.250000
